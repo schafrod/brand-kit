@@ -1,0 +1,1783 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand Kit — simmental.digital GmbH</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+<style>
+/* ============================================
+   SIMMENTAL.DIGITAL BRAND KIT
+   Version 1.0 — Maerz 2025
+   ============================================ */
+
+:root {
+  /* === PRIMARY PALETTE === */
+  --sd-charcoal: #4F565B;
+  --sd-orange: #DB7100;
+  --sd-amber: #E09900;
+  --sd-red-orange: #E02B20;
+
+  /* === NEUTRALS === */
+  --sd-black: #1A1A1A;
+  --sd-dark: #2D2D2D;
+  --sd-gray-700: #4A4A4A;
+  --sd-gray-500: #7A7A7A;
+  --sd-gray-300: #B0B0B0;
+  --sd-gray-100: #E8E8E8;
+  --sd-off-white: #F5F5F3;
+  --sd-white: #FFFFFF;
+
+  /* === GRADIENTS === */
+  --sd-gradient-primary: linear-gradient(160deg, #E09900 0%, #E02B20 100%);
+  --sd-gradient-charcoal: linear-gradient(160deg, #4F565B 0%, #2D2D2D 100%);
+  --sd-gradient-warm-subtle: linear-gradient(160deg, rgba(224,153,0,0.08) 0%, rgba(224,43,32,0.05) 100%);
+  --sd-gradient-diagonal-divider: linear-gradient(166deg, #F5F5F3 50%, transparent 50%);
+
+  /* === TYPOGRAPHY === */
+  --sd-font-display: 'Montserrat', sans-serif;
+  --sd-font-body: 'Open Sans', sans-serif;
+
+  /* === SPACING === */
+  --sd-space-xs: 4px;
+  --sd-space-sm: 8px;
+  --sd-space-md: 16px;
+  --sd-space-lg: 24px;
+  --sd-space-xl: 32px;
+  --sd-space-2xl: 48px;
+  --sd-space-3xl: 64px;
+  --sd-space-4xl: 96px;
+  --sd-space-5xl: 128px;
+
+  /* === RADII === */
+  --sd-radius-sm: 3px;
+  --sd-radius-md: 5px;
+  --sd-radius-lg: 8px;
+  --sd-radius-xl: 12px;
+
+  /* === SHADOWS === */
+  --sd-shadow-card: 0 2px 12px rgba(0,0,0,0.08);
+  --sd-shadow-elevated: 0 8px 30px rgba(0,0,0,0.12);
+  --sd-shadow-glow: inset 0 0 20px rgba(219,113,0,0.15);
+}
+
+/* === RESET & BASE === */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--sd-font-body);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--sd-black);
+  background: var(--sd-white);
+}
+
+/* === NAVIGATION === */
+.brand-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 280px;
+  height: 100vh;
+  background: var(--sd-black);
+  padding: var(--sd-space-xl);
+  overflow-y: auto;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-nav__logo {
+  margin-bottom: var(--sd-space-2xl);
+  padding-bottom: var(--sd-space-lg);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.brand-nav__logo img {
+  width: 180px;
+  height: auto;
+}
+
+.brand-nav__label {
+  font-family: var(--sd-font-display);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--sd-gray-500);
+  margin-top: var(--sd-space-xl);
+  margin-bottom: var(--sd-space-sm);
+}
+
+.brand-nav a {
+  display: block;
+  font-family: var(--sd-font-display);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--sd-gray-300);
+  text-decoration: none;
+  padding: 6px 0;
+  transition: color 0.2s, padding-left 0.2s;
+}
+
+.brand-nav a:hover,
+.brand-nav a.active {
+  color: var(--sd-white);
+  padding-left: 8px;
+}
+
+.brand-nav a.active {
+  color: var(--sd-amber);
+}
+
+.brand-nav__footer {
+  margin-top: auto;
+  padding-top: var(--sd-space-lg);
+  border-top: 1px solid rgba(255,255,255,0.1);
+  font-size: 12px;
+  color: var(--sd-gray-500);
+  line-height: 1.5;
+}
+
+/* === MAIN CONTENT === */
+.brand-main {
+  margin-left: 280px;
+  min-height: 100vh;
+}
+
+/* === HERO === */
+.brand-hero {
+  background: var(--sd-gradient-primary);
+  padding: var(--sd-space-5xl) var(--sd-space-4xl) var(--sd-space-4xl);
+  position: relative;
+  overflow: hidden;
+}
+
+.brand-hero::before {
+  content: 'SD';
+  position: absolute;
+  right: -40px;
+  top: -60px;
+  font-family: var(--sd-font-display);
+  font-weight: 900;
+  font-size: 400px;
+  color: rgba(255,255,255,0.06);
+  line-height: 1;
+  pointer-events: none;
+}
+
+.brand-hero h1 {
+  font-family: var(--sd-font-display);
+  font-size: 56px;
+  font-weight: 900;
+  color: var(--sd-white);
+  letter-spacing: -1px;
+  line-height: 1.1;
+}
+
+.brand-hero h1 span {
+  display: block;
+  font-weight: 300;
+  font-size: 24px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: var(--sd-space-sm);
+  opacity: 0.8;
+}
+
+.brand-hero__meta {
+  display: flex;
+  gap: var(--sd-space-2xl);
+  margin-top: var(--sd-space-xl);
+  font-family: var(--sd-font-display);
+  font-size: 14px;
+  color: rgba(255,255,255,0.7);
+}
+
+.brand-hero__meta strong {
+  color: var(--sd-white);
+  font-weight: 600;
+}
+
+/* === SECTIONS === */
+.brand-section {
+  padding: var(--sd-space-4xl) var(--sd-space-4xl);
+  border-bottom: 1px solid var(--sd-gray-100);
+}
+
+.brand-section--alt {
+  background: var(--sd-off-white);
+}
+
+.brand-section--dark {
+  background: var(--sd-black);
+  color: var(--sd-white);
+  border-bottom-color: rgba(255,255,255,0.05);
+}
+
+.brand-section--dark .section-subtitle { color: var(--sd-gray-300); }
+
+.section-overline {
+  font-family: var(--sd-font-display);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--sd-orange);
+  margin-bottom: var(--sd-space-sm);
+}
+
+.section-title {
+  font-family: var(--sd-font-display);
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: var(--sd-space-md);
+  letter-spacing: -0.5px;
+}
+
+.section-subtitle {
+  font-size: 18px;
+  color: var(--sd-gray-500);
+  max-width: 640px;
+  margin-bottom: var(--sd-space-3xl);
+}
+
+/* === COLOR SWATCHES === */
+.color-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--sd-space-lg);
+  margin-bottom: var(--sd-space-3xl);
+}
+
+.color-swatch {
+  border-radius: var(--sd-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--sd-shadow-card);
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  position: relative;
+}
+
+.color-swatch:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--sd-shadow-elevated);
+}
+
+.color-swatch__fill {
+  height: 120px;
+  position: relative;
+}
+
+.color-swatch__fill::after {
+  content: 'Kopiert!';
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  font-family: var(--sd-font-display);
+  font-weight: 700;
+  font-size: 14px;
+  opacity: 0;
+  transition: opacity 0.2s;
+  pointer-events: none;
+}
+
+.color-swatch.copied .color-swatch__fill::after {
+  opacity: 1;
+}
+
+.color-swatch__info {
+  padding: var(--sd-space-md);
+  background: var(--sd-white);
+}
+
+.color-swatch__name {
+  font-family: var(--sd-font-display);
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 2px;
+}
+
+.color-swatch__hex {
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 13px;
+  color: var(--sd-gray-500);
+}
+
+.color-swatch__usage {
+  font-size: 12px;
+  color: var(--sd-gray-300);
+  margin-top: 4px;
+}
+
+/* Neutral swatches */
+.neutral-strip {
+  display: flex;
+  border-radius: var(--sd-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--sd-shadow-card);
+  margin-bottom: var(--sd-space-2xl);
+}
+
+.neutral-strip__item {
+  flex: 1;
+  height: 80px;
+  display: flex;
+  align-items: flex-end;
+  padding: var(--sd-space-sm);
+  cursor: pointer;
+  transition: flex 0.3s;
+  position: relative;
+}
+
+.neutral-strip__item:hover { flex: 1.5; }
+
+.neutral-strip__label {
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 10px;
+  font-weight: 600;
+  opacity: 0.8;
+}
+
+/* === GRADIENT SHOWCASE === */
+.gradient-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--sd-space-lg);
+}
+
+.gradient-card {
+  border-radius: var(--sd-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--sd-shadow-card);
+}
+
+.gradient-card__preview {
+  height: 140px;
+  position: relative;
+}
+
+.gradient-card__code {
+  padding: var(--sd-space-md);
+  background: var(--sd-white);
+}
+
+.gradient-card__name {
+  font-family: var(--sd-font-display);
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.gradient-card__css {
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 11px;
+  color: var(--sd-gray-500);
+  word-break: break-all;
+  line-height: 1.5;
+  background: var(--sd-off-white);
+  padding: var(--sd-space-sm) var(--sd-space-md);
+  border-radius: var(--sd-radius-sm);
+  margin-top: var(--sd-space-sm);
+}
+
+.gradient-card__usage {
+  font-size: 12px;
+  color: var(--sd-gray-300);
+  margin-top: var(--sd-space-sm);
+}
+
+/* === TYPOGRAPHY === */
+.type-specimen {
+  margin-bottom: var(--sd-space-3xl);
+}
+
+.type-specimen__row {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: var(--sd-space-xl);
+  align-items: baseline;
+  padding: var(--sd-space-lg) 0;
+  border-bottom: 1px solid var(--sd-gray-100);
+}
+
+.type-specimen__meta {
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 12px;
+  color: var(--sd-gray-500);
+  line-height: 1.6;
+}
+
+.type-specimen__meta strong {
+  color: var(--sd-black);
+  font-weight: 600;
+  display: block;
+  font-family: var(--sd-font-display);
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+
+.type-h1 {
+  font-family: var(--sd-font-display);
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+.type-h2 {
+  font-family: var(--sd-font-display);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+.type-h3 {
+  font-family: var(--sd-font-display);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.type-h4 {
+  font-family: var(--sd-font-display);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.type-overline {
+  font-family: var(--sd-font-display);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--sd-orange);
+}
+
+.type-body {
+  font-family: var(--sd-font-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+.type-body-sm {
+  font-family: var(--sd-font-body);
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.7;
+  color: var(--sd-gray-700);
+}
+
+.type-caption {
+  font-family: var(--sd-font-body);
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--sd-gray-500);
+}
+
+/* Font pairing showcase */
+.font-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sd-space-2xl);
+  margin-top: var(--sd-space-2xl);
+}
+
+.font-pair__card {
+  background: var(--sd-off-white);
+  border-radius: var(--sd-radius-lg);
+  padding: var(--sd-space-xl);
+}
+
+.font-pair__label {
+  font-family: var(--sd-font-display);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--sd-orange);
+  margin-bottom: var(--sd-space-md);
+}
+
+.font-pair__demo {
+  font-size: 32px;
+  line-height: 1.3;
+  margin-bottom: var(--sd-space-md);
+}
+
+.font-pair__weights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sd-space-md);
+}
+
+.font-pair__weight {
+  font-size: 14px;
+  color: var(--sd-gray-500);
+}
+
+/* === BUTTONS === */
+.button-showcase {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sd-space-lg);
+  align-items: center;
+  margin-bottom: var(--sd-space-2xl);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--sd-font-display);
+  font-weight: 800;
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 16px 35px;
+  border-radius: var(--sd-radius-md);
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.2s, box-shadow 0.2s, opacity 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--sd-shadow-elevated);
+}
+
+.btn:active { transform: translateY(0); }
+
+.btn--primary {
+  background: var(--sd-gradient-primary);
+  color: var(--sd-white);
+}
+
+.btn--secondary {
+  background: var(--sd-gradient-charcoal);
+  color: var(--sd-white);
+}
+
+.btn--ghost {
+  background: transparent;
+  color: var(--sd-charcoal);
+  border: 2px solid var(--sd-charcoal);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.btn--ghost:hover {
+  background: var(--sd-charcoal);
+  color: var(--sd-white);
+}
+
+.btn--sm {
+  padding: 10px 24px;
+  font-size: 13px;
+}
+
+.btn--lg {
+  padding: 20px 48px;
+  font-size: 16px;
+}
+
+/* Button specs table */
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.spec-table th {
+  font-family: var(--sd-font-display);
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-align: left;
+  padding: var(--sd-space-md);
+  border-bottom: 2px solid var(--sd-black);
+  color: var(--sd-gray-500);
+}
+
+.spec-table td {
+  padding: var(--sd-space-md);
+  border-bottom: 1px solid var(--sd-gray-100);
+  vertical-align: top;
+}
+
+.spec-table code {
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 12px;
+  background: var(--sd-off-white);
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+/* === LOGO SECTION === */
+.logo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sd-space-xl);
+  margin-bottom: var(--sd-space-2xl);
+}
+
+.logo-card {
+  border-radius: var(--sd-radius-lg);
+  padding: var(--sd-space-3xl) var(--sd-space-2xl);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  min-height: 240px;
+}
+
+.logo-card--light {
+  background: var(--sd-white);
+  border: 1px solid var(--sd-gray-100);
+}
+
+.logo-card--dark {
+  background: var(--sd-black);
+}
+
+.logo-card--gradient {
+  background: var(--sd-gradient-primary);
+}
+
+.logo-card--charcoal {
+  background: var(--sd-charcoal);
+}
+
+.logo-card img {
+  max-width: 300px;
+  height: auto;
+}
+
+.logo-card__label {
+  position: absolute;
+  bottom: var(--sd-space-md);
+  left: var(--sd-space-md);
+  font-family: var(--sd-font-display);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.logo-card--light .logo-card__label { color: var(--sd-gray-300); }
+.logo-card--dark .logo-card__label { color: var(--sd-gray-500); }
+.logo-card--gradient .logo-card__label { color: rgba(255,255,255,0.5); }
+.logo-card--charcoal .logo-card__label { color: rgba(255,255,255,0.4); }
+
+.logo-clearspace {
+  background: var(--sd-off-white);
+  border-radius: var(--sd-radius-lg);
+  padding: var(--sd-space-2xl);
+  text-align: center;
+  margin-bottom: var(--sd-space-2xl);
+}
+
+.logo-clearspace__demo {
+  display: inline-block;
+  position: relative;
+  padding: 40px;
+}
+
+.logo-clearspace__demo::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 2px dashed var(--sd-orange);
+  border-radius: 4px;
+  opacity: 0.4;
+}
+
+.logo-clearspace__demo img {
+  max-width: 240px;
+  display: block;
+}
+
+.logo-clearspace__note {
+  font-size: 13px;
+  color: var(--sd-gray-500);
+  margin-top: var(--sd-space-md);
+}
+
+/* === SPACING === */
+.spacing-demo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sd-space-md);
+  margin-bottom: var(--sd-space-2xl);
+}
+
+.spacing-item {
+  text-align: center;
+}
+
+.spacing-item__bar {
+  background: var(--sd-gradient-primary);
+  border-radius: 3px;
+  margin: 0 auto var(--sd-space-sm);
+  width: 40px;
+  opacity: 0.8;
+}
+
+.spacing-item__label {
+  font-family: var(--sd-font-display);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--sd-gray-700);
+}
+
+.spacing-item__val {
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 11px;
+  color: var(--sd-gray-500);
+}
+
+/* === TONE OF VOICE === */
+.voice-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sd-space-lg);
+  margin-bottom: var(--sd-space-3xl);
+}
+
+.voice-card {
+  background: var(--sd-off-white);
+  border-radius: var(--sd-radius-lg);
+  padding: var(--sd-space-xl);
+  border-left: 4px solid var(--sd-orange);
+}
+
+.voice-card__title {
+  font-family: var(--sd-font-display);
+  font-weight: 800;
+  font-size: 18px;
+  margin-bottom: var(--sd-space-sm);
+  color: var(--sd-black);
+}
+
+.voice-card__desc {
+  font-size: 14px;
+  color: var(--sd-gray-700);
+  line-height: 1.6;
+}
+
+/* Do's and Don'ts */
+.dos-donts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sd-space-xl);
+  margin-top: var(--sd-space-2xl);
+}
+
+.dos-donts__col h4 {
+  font-family: var(--sd-font-display);
+  font-weight: 800;
+  font-size: 16px;
+  margin-bottom: var(--sd-space-md);
+  display: flex;
+  align-items: center;
+  gap: var(--sd-space-sm);
+}
+
+.dos-donts__col--do h4 { color: #2A9D3E; }
+.dos-donts__col--dont h4 { color: var(--sd-red-orange); }
+
+.dos-donts__col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.dos-donts__col li {
+  padding: var(--sd-space-sm) 0;
+  font-size: 14px;
+  line-height: 1.6;
+  border-bottom: 1px solid var(--sd-gray-100);
+  padding-left: 24px;
+  position: relative;
+}
+
+.dos-donts__col--do li::before {
+  content: '\2713';
+  position: absolute;
+  left: 0;
+  color: #2A9D3E;
+  font-weight: 700;
+}
+
+.dos-donts__col--dont li::before {
+  content: '\2717';
+  position: absolute;
+  left: 0;
+  color: var(--sd-red-orange);
+  font-weight: 700;
+}
+
+/* Voice examples */
+.voice-example {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sd-space-lg);
+  margin-bottom: var(--sd-space-lg);
+}
+
+.voice-example__card {
+  padding: var(--sd-space-lg);
+  border-radius: var(--sd-radius-lg);
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--sd-black);
+}
+
+.voice-example__card--good {
+  background: #f0faf2;
+  border: 1px solid #c3e8cb;
+}
+
+.voice-example__card--bad {
+  background: #fef2f1;
+  border: 1px solid #f5ccc9;
+}
+
+.voice-example__label {
+  font-family: var(--sd-font-display);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: var(--sd-space-sm);
+}
+
+.voice-example__card--good .voice-example__label { color: #2A9D3E; }
+.voice-example__card--bad .voice-example__label { color: var(--sd-red-orange); }
+
+/* === SHADOW SHOWCASE === */
+.shadow-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sd-space-xl);
+  margin-bottom: var(--sd-space-2xl);
+}
+
+.shadow-demo {
+  background: var(--sd-white);
+  border-radius: var(--sd-radius-lg);
+  padding: var(--sd-space-xl);
+  text-align: center;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.shadow-demo__label {
+  font-family: var(--sd-font-display);
+  font-weight: 700;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.shadow-demo__css {
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 10px;
+  color: var(--sd-gray-500);
+}
+
+/* === DO'S AND DON'TS VISUAL === */
+.rules-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sd-space-lg);
+  margin-bottom: var(--sd-space-2xl);
+}
+
+.rule-card {
+  border-radius: var(--sd-radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--sd-gray-100);
+}
+
+.rule-card__preview {
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--sd-space-lg);
+}
+
+.rule-card__label {
+  padding: var(--sd-space-md);
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: var(--sd-space-sm);
+}
+
+.rule-card--do .rule-card__label {
+  background: #f0faf2;
+  color: #2A9D3E;
+  font-weight: 600;
+}
+
+.rule-card--dont .rule-card__label {
+  background: #fef2f1;
+  color: var(--sd-red-orange);
+  font-weight: 600;
+}
+
+/* === CSS VARIABLES EXPORT === */
+.code-block {
+  background: var(--sd-black);
+  color: #e0e0e0;
+  padding: var(--sd-space-xl);
+  border-radius: var(--sd-radius-lg);
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 13px;
+  line-height: 1.8;
+  overflow-x: auto;
+  position: relative;
+}
+
+.code-block__copy {
+  position: absolute;
+  top: var(--sd-space-md);
+  right: var(--sd-space-md);
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: var(--sd-white);
+  font-family: var(--sd-font-display);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: var(--sd-radius-sm);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.code-block__copy:hover { background: rgba(255,255,255,0.2); }
+
+.code-comment { color: #6a737d; }
+.code-prop { color: #79b8ff; }
+.code-val { color: #f97583; }
+.code-str { color: #9ecbff; }
+
+/* === RESPONSIVE === */
+@media (max-width: 1200px) {
+  .color-grid { grid-template-columns: repeat(2, 1fr); }
+  .voice-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 960px) {
+  .brand-nav {
+    position: fixed;
+    width: 100%;
+    height: auto;
+    max-height: 70px;
+    overflow: hidden;
+    transition: max-height 0.3s;
+    padding: var(--sd-space-md) var(--sd-space-lg);
+  }
+  .brand-nav__logo { margin-bottom: var(--sd-space-md); padding-bottom: 0; border-bottom: none; }
+  .brand-nav__logo img { width: 140px; }
+  .brand-nav.open { max-height: 100vh; overflow-y: auto; }
+  .brand-main { margin-left: 0; margin-top: 70px; }
+  .brand-section { padding: var(--sd-space-2xl) var(--sd-space-lg); }
+  .brand-hero { padding: var(--sd-space-3xl) var(--sd-space-lg) var(--sd-space-2xl); }
+  .brand-hero h1 { font-size: 36px; }
+  .logo-grid, .gradient-grid, .font-pair, .rules-grid, .dos-donts, .voice-example {
+    grid-template-columns: 1fr;
+  }
+  .type-specimen__row { grid-template-columns: 1fr; gap: var(--sd-space-sm); }
+}
+
+/* === PRINT === */
+@media print {
+  .brand-nav { display: none; }
+  .brand-main { margin-left: 0; }
+  .brand-section { page-break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="brand-nav" id="brandNav">
+  <div class="brand-nav__logo">
+    <img src="logo-weiss.png" alt="simmental.digital" onerror="this.style.display='none';this.parentElement.innerHTML='<span style=&quot;font-family:Montserrat;font-weight:900;color:white;font-size:18px&quot;>SIMMENTAL<br>.DIGITAL</span>'">
+  </div>
+
+  <div class="brand-nav__label">Grundlagen</div>
+  <a href="#logo">Logo</a>
+  <a href="#farben">Farbpalette</a>
+  <a href="#gradienten">Gradienten</a>
+  <a href="#typografie">Typografie</a>
+
+  <div class="brand-nav__label">Komponenten</div>
+  <a href="#buttons">Buttons</a>
+  <a href="#schatten">Schatten & Radii</a>
+  <a href="#spacing">Spacing-System</a>
+
+  <div class="brand-nav__label">Richtlinien</div>
+  <a href="#stimme">Markenstimme</a>
+  <a href="#dos-donts">Do's & Don'ts</a>
+  <a href="#export">CSS Export</a>
+
+  <div class="brand-nav__footer">
+    simmental.digital GmbH<br>
+    Brand Kit v1.0<br>
+    Stand: M&auml;rz 2025
+  </div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main class="brand-main">
+
+  <!-- HERO -->
+  <section class="brand-hero">
+    <h1>
+      <span>Brand Kit</span>
+      simmental.digital
+    </h1>
+    <div class="brand-hero__meta">
+      <div><strong>Version</strong> 1.0</div>
+      <div><strong>Stand</strong> M&auml;rz 2025</div>
+      <div><strong>Erstellt f&uuml;r</strong> Interne & externe Partner</div>
+    </div>
+  </section>
+
+  <!-- LOGO -->
+  <section class="brand-section" id="logo">
+    <div class="section-overline">01 — Grundlagen</div>
+    <h2 class="section-title">Logo</h2>
+    <p class="section-subtitle">Die Wortmarke SIMMENTAL.DIGITAL ist das prim&auml;re Erkennungszeichen. Sie existiert in Schwarz und Weiss &mdash; niemals in Farbe.</p>
+
+    <div class="logo-grid">
+      <div class="logo-card logo-card--light">
+        <img src="logo-schwarz.png" alt="Logo schwarz" onerror="this.outerHTML='<span style=&quot;font-family:Montserrat;font-weight:900;font-size:32px;letter-spacing:-1px;color:#1A1A1A&quot;>SIMMENTAL<br>.DIGITAL</span>'">
+        <span class="logo-card__label">Auf hellem Hintergrund</span>
+      </div>
+      <div class="logo-card logo-card--dark">
+        <img src="logo-weiss.png" alt="Logo weiss" onerror="this.outerHTML='<span style=&quot;font-family:Montserrat;font-weight:900;font-size:32px;letter-spacing:-1px;color:#FFFFFF&quot;>SIMMENTAL<br>.DIGITAL</span>'">
+        <span class="logo-card__label">Auf dunklem Hintergrund</span>
+      </div>
+      <div class="logo-card logo-card--gradient">
+        <img src="logo-weiss.png" alt="Logo auf Gradient" onerror="this.outerHTML='<span style=&quot;font-family:Montserrat;font-weight:900;font-size:32px;letter-spacing:-1px;color:#FFFFFF&quot;>SIMMENTAL<br>.DIGITAL</span>'">
+        <span class="logo-card__label">Auf Marken-Gradient</span>
+      </div>
+      <div class="logo-card logo-card--charcoal">
+        <img src="logo-weiss.png" alt="Logo auf Charcoal" onerror="this.outerHTML='<span style=&quot;font-family:Montserrat;font-weight:900;font-size:32px;letter-spacing:-1px;color:#FFFFFF&quot;>SIMMENTAL<br>.DIGITAL</span>'">
+        <span class="logo-card__label">Auf Charcoal</span>
+      </div>
+    </div>
+
+    <h3 style="font-family:var(--sd-font-display);font-size:20px;font-weight:700;margin-bottom:var(--sd-space-md)">Schutzzone</h3>
+    <div class="logo-clearspace">
+      <div class="logo-clearspace__demo">
+        <img src="logo-schwarz.png" alt="Schutzzone" onerror="this.outerHTML='<span style=&quot;font-family:Montserrat;font-weight:900;font-size:28px;letter-spacing:-1px&quot;>SIMMENTAL<br>.DIGITAL</span>'">
+      </div>
+      <p class="logo-clearspace__note">Mindestabstand: H&ouml;he des Buchstabens &laquo;S&raquo; auf allen Seiten. Kein anderes Element darf in die Schutzzone eindringen.</p>
+    </div>
+
+    <h3 style="font-family:var(--sd-font-display);font-size:20px;font-weight:700;margin-bottom:var(--sd-space-md)">Logo-Mindestgr&ouml;sse</h3>
+    <p style="font-size:14px;color:var(--sd-gray-700);margin-bottom:var(--sd-space-xl)">Digital: 120px Breite &bull; Print: 30mm Breite</p>
+  </section>
+
+  <!-- FARBEN -->
+  <section class="brand-section brand-section--alt" id="farben">
+    <div class="section-overline">02 — Grundlagen</div>
+    <h2 class="section-title">Farbpalette</h2>
+    <p class="section-subtitle">Warme, kraftvolle Farben die Energie und Tatendrang ausstrahlen. Orange und Rot sind die dominierenden Akzentfarben.</p>
+
+    <h3 style="font-family:var(--sd-font-display);font-size:20px;font-weight:700;margin-bottom:var(--sd-space-lg)">Prim&auml;rfarben</h3>
+    <div class="color-grid">
+      <div class="color-swatch" data-color="#4F565B" onclick="copyColor(this)">
+        <div class="color-swatch__fill" style="background:#4F565B"></div>
+        <div class="color-swatch__info">
+          <div class="color-swatch__name">Charcoal</div>
+          <div class="color-swatch__hex">#4F565B</div>
+          <div class="color-swatch__usage">Texte, Hintergr&uuml;nde, Sekund&auml;r-Buttons</div>
+        </div>
+      </div>
+      <div class="color-swatch" data-color="#DB7100" onclick="copyColor(this)">
+        <div class="color-swatch__fill" style="background:#DB7100"></div>
+        <div class="color-swatch__info">
+          <div class="color-swatch__name">Orange</div>
+          <div class="color-swatch__hex">#DB7100</div>
+          <div class="color-swatch__usage">Akzente, Overlines, Hover-Zust&auml;nde</div>
+        </div>
+      </div>
+      <div class="color-swatch" data-color="#E09900" onclick="copyColor(this)">
+        <div class="color-swatch__fill" style="background:#E09900"></div>
+        <div class="color-swatch__info">
+          <div class="color-swatch__name">Amber</div>
+          <div class="color-swatch__hex">#E09900</div>
+          <div class="color-swatch__usage">Gradient-Start, Highlights</div>
+        </div>
+      </div>
+      <div class="color-swatch" data-color="#E02B20" onclick="copyColor(this)">
+        <div class="color-swatch__fill" style="background:#E02B20"></div>
+        <div class="color-swatch__info">
+          <div class="color-swatch__name">Rot-Orange</div>
+          <div class="color-swatch__hex">#E02B20</div>
+          <div class="color-swatch__usage">Gradient-Ende, CTAs, Warnungen</div>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="font-family:var(--sd-font-display);font-size:20px;font-weight:700;margin-bottom:var(--sd-space-lg)">Neutrale Farben</h3>
+    <div class="neutral-strip">
+      <div class="neutral-strip__item" style="background:#1A1A1A" onclick="copyColor(this)" data-color="#1A1A1A">
+        <span class="neutral-strip__label" style="color:rgba(255,255,255,0.6)">#1A1A1A</span>
+      </div>
+      <div class="neutral-strip__item" style="background:#2D2D2D" onclick="copyColor(this)" data-color="#2D2D2D">
+        <span class="neutral-strip__label" style="color:rgba(255,255,255,0.6)">#2D2D2D</span>
+      </div>
+      <div class="neutral-strip__item" style="background:#4A4A4A" onclick="copyColor(this)" data-color="#4A4A4A">
+        <span class="neutral-strip__label" style="color:rgba(255,255,255,0.6)">#4A4A4A</span>
+      </div>
+      <div class="neutral-strip__item" style="background:#7A7A7A" onclick="copyColor(this)" data-color="#7A7A7A">
+        <span class="neutral-strip__label" style="color:rgba(255,255,255,0.5)">#7A7A7A</span>
+      </div>
+      <div class="neutral-strip__item" style="background:#B0B0B0" onclick="copyColor(this)" data-color="#B0B0B0">
+        <span class="neutral-strip__label" style="color:rgba(0,0,0,0.5)">#B0B0B0</span>
+      </div>
+      <div class="neutral-strip__item" style="background:#E8E8E8" onclick="copyColor(this)" data-color="#E8E8E8">
+        <span class="neutral-strip__label" style="color:rgba(0,0,0,0.4)">#E8E8E8</span>
+      </div>
+      <div class="neutral-strip__item" style="background:#F5F5F3" onclick="copyColor(this)" data-color="#F5F5F3">
+        <span class="neutral-strip__label" style="color:rgba(0,0,0,0.4)">#F5F5F3</span>
+      </div>
+      <div class="neutral-strip__item" style="background:#FFFFFF;border:1px solid #E8E8E8" onclick="copyColor(this)" data-color="#FFFFFF">
+        <span class="neutral-strip__label" style="color:rgba(0,0,0,0.3)">#FFFFFF</span>
+      </div>
+    </div>
+    <p style="font-size:13px;color:var(--sd-gray-500);text-align:center">Klicke auf eine Farbe, um den HEX-Wert zu kopieren</p>
+  </section>
+
+  <!-- GRADIENTEN -->
+  <section class="brand-section" id="gradienten">
+    <div class="section-overline">03 — Grundlagen</div>
+    <h2 class="section-title">Gradienten</h2>
+    <p class="section-subtitle">Der Amber-nach-Rot Gradient ist das visuelle Markenzeichen. Immer im 160&deg;-Winkel.</p>
+
+    <div class="gradient-grid">
+      <div class="gradient-card">
+        <div class="gradient-card__preview" style="background:linear-gradient(160deg, #E09900 0%, #E02B20 100%)"></div>
+        <div class="gradient-card__code">
+          <div class="gradient-card__name">Prim&auml;r-Gradient</div>
+          <div class="gradient-card__usage">CTAs, Hero-Bereiche, Akzentfl&auml;chen</div>
+          <div class="gradient-card__css">linear-gradient(160deg, #E09900 0%, #E02B20 100%)</div>
+        </div>
+      </div>
+      <div class="gradient-card">
+        <div class="gradient-card__preview" style="background:linear-gradient(160deg, #4F565B 0%, #2D2D2D 100%)"></div>
+        <div class="gradient-card__code">
+          <div class="gradient-card__name">Charcoal-Gradient</div>
+          <div class="gradient-card__usage">Sekund&auml;r-Buttons, Footer, dunkle Sektionen</div>
+          <div class="gradient-card__css">linear-gradient(160deg, #4F565B 0%, #2D2D2D 100%)</div>
+        </div>
+      </div>
+      <div class="gradient-card">
+        <div class="gradient-card__preview" style="background:linear-gradient(160deg, rgba(224,153,0,0.08) 0%, rgba(224,43,32,0.05) 100%)"></div>
+        <div class="gradient-card__code">
+          <div class="gradient-card__name">Subtiler Warm-Gradient</div>
+          <div class="gradient-card__usage">Hintergr&uuml;nde, Cards, dezente W&auml;rme</div>
+          <div class="gradient-card__css">linear-gradient(160deg, rgba(224,153,0,0.08), rgba(224,43,32,0.05))</div>
+        </div>
+      </div>
+      <div class="gradient-card">
+        <div class="gradient-card__preview" style="background:linear-gradient(166deg, #F5F5F3 50%, #FFFFFF 50%)"></div>
+        <div class="gradient-card__code">
+          <div class="gradient-card__name">Diagonaler Sektions-Teiler</div>
+          <div class="gradient-card__usage">Visuelle Trennung von Sektionen</div>
+          <div class="gradient-card__css">linear-gradient(166deg, #F5F5F3 50%, #FFFFFF 50%)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TYPOGRAFIE -->
+  <section class="brand-section brand-section--alt" id="typografie">
+    <div class="section-overline">04 — Grundlagen</div>
+    <h2 class="section-title">Typografie</h2>
+    <p class="section-subtitle">Montserrat f&uuml;r &Uuml;berschriften und UI-Elemente, Open Sans f&uuml;r Fliesstext. Klare Hierarchie, hohe Lesbarkeit.</p>
+
+    <div class="font-pair">
+      <div class="font-pair__card">
+        <div class="font-pair__label">Display-Schrift</div>
+        <div class="font-pair__demo" style="font-family:'Montserrat',sans-serif;font-weight:800">Montserrat</div>
+        <div class="font-pair__weights">
+          <span class="font-pair__weight" style="font-family:'Montserrat';font-weight:300">Light 300</span>
+          <span class="font-pair__weight" style="font-family:'Montserrat';font-weight:500">Medium 500</span>
+          <span class="font-pair__weight" style="font-family:'Montserrat';font-weight:700">Bold 700</span>
+          <span class="font-pair__weight" style="font-family:'Montserrat';font-weight:800">ExtraBold 800</span>
+          <span class="font-pair__weight" style="font-family:'Montserrat';font-weight:900">Black 900</span>
+        </div>
+      </div>
+      <div class="font-pair__card">
+        <div class="font-pair__label">Fliesstext-Schrift</div>
+        <div class="font-pair__demo" style="font-family:'Open Sans',sans-serif;font-weight:400">Open Sans</div>
+        <div class="font-pair__weights">
+          <span class="font-pair__weight" style="font-family:'Open Sans';font-weight:300">Light 300</span>
+          <span class="font-pair__weight" style="font-family:'Open Sans';font-weight:400">Regular 400</span>
+          <span class="font-pair__weight" style="font-family:'Open Sans';font-weight:600">SemiBold 600</span>
+          <span class="font-pair__weight" style="font-family:'Open Sans';font-weight:700">Bold 700</span>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="font-family:var(--sd-font-display);font-size:20px;font-weight:700;margin:var(--sd-space-2xl) 0 var(--sd-space-lg)">Schrift-Hierarchie</h3>
+    <div class="type-specimen">
+      <div class="type-specimen__row">
+        <div class="type-specimen__meta">
+          <strong>H1 &mdash; Seitentitel</strong>
+          Montserrat 800<br>48px / 1.1<br>Letter-spacing: -1px
+        </div>
+        <div class="type-h1">Frag den Dicken</div>
+      </div>
+      <div class="type-specimen__row">
+        <div class="type-specimen__meta">
+          <strong>H2 &mdash; Sektions-Titel</strong>
+          Montserrat 700<br>36px / 1.2<br>Letter-spacing: -0.5px
+        </div>
+        <div class="type-h2">Wir bringen dein KMU nach vorne</div>
+      </div>
+      <div class="type-specimen__row">
+        <div class="type-specimen__meta">
+          <strong>H3 &mdash; Unter-Titel</strong>
+          Montserrat 700<br>28px / 1.3
+        </div>
+        <div class="type-h3">Social Recruiting f&uuml;r Betriebe</div>
+      </div>
+      <div class="type-specimen__row">
+        <div class="type-specimen__meta">
+          <strong>H4 &mdash; Karten-Titel</strong>
+          Montserrat 600<br>22px / 1.4
+        </div>
+        <div class="type-h4">Ergebnisse statt Versprechen</div>
+      </div>
+      <div class="type-specimen__row">
+        <div class="type-specimen__meta">
+          <strong>Overline</strong>
+          Montserrat 700<br>12px / uppercase<br>Letter-spacing: 3px
+        </div>
+        <div class="type-overline">Unsere Dienstleistungen</div>
+      </div>
+      <div class="type-specimen__row">
+        <div class="type-specimen__meta">
+          <strong>Body</strong>
+          Open Sans 400<br>16px / 1.7
+        </div>
+        <div class="type-body">Wir helfen KMU im Berner Oberland, online sichtbar zu werden und die richtigen Mitarbeitenden zu finden. Kein Bullshit, keine leeren Versprechen &mdash; nur Ergebnisse.</div>
+      </div>
+      <div class="type-specimen__row">
+        <div class="type-specimen__meta">
+          <strong>Body Small</strong>
+          Open Sans 300<br>14px / 1.7
+        </div>
+        <div class="type-body-sm">Zusatzinformationen, Beschreibungen und erkl&auml;rende Texte in kleinerer Gr&ouml;sse f&uuml;r untergeordnete Inhalte.</div>
+      </div>
+      <div class="type-specimen__row">
+        <div class="type-specimen__meta">
+          <strong>Caption</strong>
+          Open Sans 400<br>12px
+        </div>
+        <div class="type-caption">Bildunterschriften, Metadaten, Fussnoten</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUTTONS -->
+  <section class="brand-section" id="buttons">
+    <div class="section-overline">05 — Komponenten</div>
+    <h2 class="section-title">Buttons</h2>
+    <p class="section-subtitle">Drei Button-Varianten f&uuml;r unterschiedliche Hierarchie-Stufen. Immer in Montserrat ExtraBold, Grossbuchstaben.</p>
+
+    <h3 style="font-family:var(--sd-font-display);font-size:20px;font-weight:700;margin-bottom:var(--sd-space-lg)">Standard-Gr&ouml;sse</h3>
+    <div class="button-showcase">
+      <button class="btn btn--primary">Jetzt starten</button>
+      <button class="btn btn--secondary">Mehr erfahren</button>
+      <button class="btn btn--ghost">Kontakt</button>
+    </div>
+
+    <h3 style="font-family:var(--sd-font-display);font-size:20px;font-weight:700;margin-bottom:var(--sd-space-lg)">Gr&ouml;ssen</h3>
+    <div class="button-showcase">
+      <button class="btn btn--primary btn--sm">Klein</button>
+      <button class="btn btn--primary">Standard</button>
+      <button class="btn btn--primary btn--lg">Gross</button>
+    </div>
+
+    <h3 style="font-family:var(--sd-font-display);font-size:20px;font-weight:700;margin:var(--sd-space-2xl) 0 var(--sd-space-lg)">Spezifikationen</h3>
+    <table class="spec-table">
+      <thead>
+        <tr>
+          <th>Variante</th>
+          <th>Hintergrund</th>
+          <th>Schrift</th>
+          <th>Padding</th>
+          <th>Radius</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Prim&auml;r</strong></td>
+          <td><code>var(--sd-gradient-primary)</code></td>
+          <td>Montserrat 800, 15px, uppercase</td>
+          <td><code>16px 35px</code></td>
+          <td><code>5px</code></td>
+        </tr>
+        <tr>
+          <td><strong>Sekund&auml;r</strong></td>
+          <td><code>var(--sd-gradient-charcoal)</code></td>
+          <td>Montserrat 800, 15px, uppercase</td>
+          <td><code>16px 35px</code></td>
+          <td><code>5px</code></td>
+        </tr>
+        <tr>
+          <td><strong>Ghost</strong></td>
+          <td>Transparent + <code>2px</code> Border</td>
+          <td>Montserrat 700, 14px, uppercase</td>
+          <td><code>16px 35px</code></td>
+          <td><code>5px</code></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- SCHATTEN & RADII -->
+  <section class="brand-section brand-section--alt" id="schatten">
+    <div class="section-overline">06 — Komponenten</div>
+    <h2 class="section-title">Schatten & Radii</h2>
+    <p class="section-subtitle">Dezente Schatten f&uuml;r Tiefe, sparsam eingesetzt. Radii sind bewusst klein gehalten &mdash; wir sind nicht verspielt, sondern direkt.</p>
+
+    <h3 style="font-family:var(--sd-font-display);font-size:20px;font-weight:700;margin-bottom:var(--sd-space-lg)">Schatten</h3>
+    <div class="shadow-grid">
+      <div class="shadow-demo" style="box-shadow:var(--sd-shadow-card)">
+        <div class="shadow-demo__label">Card</div>
+        <div class="shadow-demo__css">0 2px 12px rgba(0,0,0,0.08)</div>
+      </div>
+      <div class="shadow-demo" style="box-shadow:var(--sd-shadow-elevated)">
+        <div class="shadow-demo__label">Elevated</div>
+        <div class="shadow-demo__css">0 8px 30px rgba(0,0,0,0.12)</div>
+      </div>
+      <div class="shadow-demo" style="box-shadow:var(--sd-shadow-glow);background:linear-gradient(160deg, rgba(224,153,0,0.05), rgba(224,43,32,0.03))">
+        <div class="shadow-demo__label">Glow</div>
+        <div class="shadow-demo__css">inset 0 0 20px rgba(219,113,0,0.15)</div>
+      </div>
+    </div>
+
+    <h3 style="font-family:var(--sd-font-display);font-size:20px;font-weight:700;margin-bottom:var(--sd-space-lg)">Border Radii</h3>
+    <div style="display:flex;gap:var(--sd-space-xl);flex-wrap:wrap">
+      <div style="text-align:center">
+        <div style="width:80px;height:80px;background:var(--sd-gradient-primary);border-radius:3px;margin:0 auto var(--sd-space-sm)"></div>
+        <span style="font-family:var(--sd-font-display);font-size:13px;font-weight:700">SM</span><br>
+        <span style="font-family:monospace;font-size:12px;color:var(--sd-gray-500)">3px</span>
+      </div>
+      <div style="text-align:center">
+        <div style="width:80px;height:80px;background:var(--sd-gradient-primary);border-radius:5px;margin:0 auto var(--sd-space-sm)"></div>
+        <span style="font-family:var(--sd-font-display);font-size:13px;font-weight:700">MD</span><br>
+        <span style="font-family:monospace;font-size:12px;color:var(--sd-gray-500)">5px</span>
+      </div>
+      <div style="text-align:center">
+        <div style="width:80px;height:80px;background:var(--sd-gradient-primary);border-radius:8px;margin:0 auto var(--sd-space-sm)"></div>
+        <span style="font-family:var(--sd-font-display);font-size:13px;font-weight:700">LG</span><br>
+        <span style="font-family:monospace;font-size:12px;color:var(--sd-gray-500)">8px</span>
+      </div>
+      <div style="text-align:center">
+        <div style="width:80px;height:80px;background:var(--sd-gradient-primary);border-radius:12px;margin:0 auto var(--sd-space-sm)"></div>
+        <span style="font-family:var(--sd-font-display);font-size:13px;font-weight:700">XL</span><br>
+        <span style="font-family:monospace;font-size:12px;color:var(--sd-gray-500)">12px</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPACING -->
+  <section class="brand-section" id="spacing">
+    <div class="section-overline">07 — Komponenten</div>
+    <h2 class="section-title">Spacing-System</h2>
+    <p class="section-subtitle">Konsistente Abst&auml;nde basierend auf einem 8px-Raster. Grossz&uuml;gig aber strukturiert.</p>
+
+    <div class="spacing-demo">
+      <div class="spacing-item">
+        <div class="spacing-item__bar" style="height:4px"></div>
+        <div class="spacing-item__label">XS</div>
+        <div class="spacing-item__val">4px</div>
+      </div>
+      <div class="spacing-item">
+        <div class="spacing-item__bar" style="height:8px"></div>
+        <div class="spacing-item__label">SM</div>
+        <div class="spacing-item__val">8px</div>
+      </div>
+      <div class="spacing-item">
+        <div class="spacing-item__bar" style="height:16px"></div>
+        <div class="spacing-item__label">MD</div>
+        <div class="spacing-item__val">16px</div>
+      </div>
+      <div class="spacing-item">
+        <div class="spacing-item__bar" style="height:24px"></div>
+        <div class="spacing-item__label">LG</div>
+        <div class="spacing-item__val">24px</div>
+      </div>
+      <div class="spacing-item">
+        <div class="spacing-item__bar" style="height:32px"></div>
+        <div class="spacing-item__label">XL</div>
+        <div class="spacing-item__val">32px</div>
+      </div>
+      <div class="spacing-item">
+        <div class="spacing-item__bar" style="height:48px"></div>
+        <div class="spacing-item__label">2XL</div>
+        <div class="spacing-item__val">48px</div>
+      </div>
+      <div class="spacing-item">
+        <div class="spacing-item__bar" style="height:64px"></div>
+        <div class="spacing-item__label">3XL</div>
+        <div class="spacing-item__val">64px</div>
+      </div>
+      <div class="spacing-item">
+        <div class="spacing-item__bar" style="height:96px"></div>
+        <div class="spacing-item__label">4XL</div>
+        <div class="spacing-item__val">96px</div>
+      </div>
+      <div class="spacing-item">
+        <div class="spacing-item__bar" style="height:128px"></div>
+        <div class="spacing-item__label">5XL</div>
+        <div class="spacing-item__val">128px</div>
+      </div>
+    </div>
+
+    <table class="spec-table" style="max-width:600px">
+      <thead>
+        <tr><th>Kontext</th><th>Empfohlener Abstand</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Innerhalb von Karten</td><td><code>MD</code> bis <code>XL</code> (16&ndash;32px)</td></tr>
+        <tr><td>Zwischen Elementen</td><td><code>LG</code> bis <code>XL</code> (24&ndash;32px)</td></tr>
+        <tr><td>Zwischen Sektionen</td><td><code>3XL</code> bis <code>4XL</code> (64&ndash;96px)</td></tr>
+        <tr><td>Seitenrand (Desktop)</td><td><code>4XL</code> (96px)</td></tr>
+        <tr><td>Seitenrand (Mobile)</td><td><code>LG</code> (24px)</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- MARKENSTIMME -->
+  <section class="brand-section brand-section--dark" id="stimme">
+    <div class="section-overline">08 — Richtlinien</div>
+    <h2 class="section-title">Markenstimme</h2>
+    <p class="section-subtitle">Wir reden wie ein kompetenter Kumpel, nicht wie eine gesichtslose Agentur. Direkt, ehrlich, auf Augenh&ouml;he.</p>
+
+    <div class="voice-grid">
+      <div class="voice-card">
+        <div class="voice-card__title">Direkt</div>
+        <div class="voice-card__desc">Wir kommen auf den Punkt. Keine verschachtelten S&auml;tze, kein Marketing-Blabla. Wenn etwas Bullshit ist, sagen wir das.</div>
+      </div>
+      <div class="voice-card">
+        <div class="voice-card__title">Selbstbewusst</div>
+        <div class="voice-card__desc">Wir wissen, was wir k&ouml;nnen, und stehen dazu. Keine &uuml;bertriebene Bescheidenheit, aber auch keine leeren Versprechen.</div>
+      </div>
+      <div class="voice-card">
+        <div class="voice-card__title">Nahbar</div>
+        <div class="voice-card__desc">Du-Ansprache, informeller Ton. Wir sind der Typ aus dem Simmental, der sich auch mit Technik auskennt &mdash; nicht McKinsey.</div>
+      </div>
+      <div class="voice-card">
+        <div class="voice-card__title">Lokal verwurzelt</div>
+        <div class="voice-card__desc">Berner Oberland ist unser Zuhause. Wir kennen die Region, die Leute, die Herausforderungen. Das merkt man in unserer Sprache.</div>
+      </div>
+      <div class="voice-card">
+        <div class="voice-card__title">Ergebnisorientiert</div>
+        <div class="voice-card__desc">Wir reden &uuml;ber Resultate, nicht &uuml;ber Prozesse. Zahlen, Fakten, konkrete Verbesserungen &mdash; das z&auml;hlt.</div>
+      </div>
+      <div class="voice-card">
+        <div class="voice-card__title">Mutig</div>
+        <div class="voice-card__desc">Wir trauen uns was. &laquo;Frag den Dicken&raquo; als Slogan? Genau. Wir nehmen uns selbst nicht zu ernst, aber unsere Arbeit schon.</div>
+      </div>
+    </div>
+
+    <h3 style="font-family:var(--sd-font-display);font-size:20px;font-weight:700;margin-bottom:var(--sd-space-lg);color:var(--sd-white)">Sprachbeispiele</h3>
+
+    <div class="voice-example">
+      <div class="voice-example__card voice-example__card--good">
+        <div class="voice-example__label">&#10003; So klingen wir</div>
+        &laquo;Wir bringen dein KMU in 4 Wochen auf Social Media &mdash; mit echten Bewerbungen, nicht nur Likes.&raquo;
+      </div>
+      <div class="voice-example__card voice-example__card--bad">
+        <div class="voice-example__label">&#10007; So klingen wir nicht</div>
+        &laquo;Unsere ganzheitliche Social-Media-Strategie optimiert Ihre Employer-Brand-Pr&auml;senz f&uuml;r maximale Candidate-Attraction.&raquo;
+      </div>
+    </div>
+
+    <div class="voice-example">
+      <div class="voice-example__card voice-example__card--good">
+        <div class="voice-example__label">&#10003; So klingen wir</div>
+        &laquo;Deine Webseite? Ehrlich gesagt, die bremst dich aus. Wir zeigen dir warum und fixen das.&raquo;
+      </div>
+      <div class="voice-example__card voice-example__card--bad">
+        <div class="voice-example__label">&#10007; So klingen wir nicht</div>
+        &laquo;Nach eingehender Analyse Ihrer digitalen Pr&auml;senz identifizierten wir Optimierungspotenziale in der User Experience.&raquo;
+      </div>
+    </div>
+
+    <div class="voice-example">
+      <div class="voice-example__card voice-example__card--good">
+        <div class="voice-example__label">&#10003; So klingen wir</div>
+        &laquo;3'900 Stutz, 3 Monate, 12 neue Bewerbungen. Punkt.&raquo;
+      </div>
+      <div class="voice-example__card voice-example__card--bad">
+        <div class="voice-example__label">&#10007; So klingen wir nicht</div>
+        &laquo;Investieren Sie in ein massgeschneidertes Talent-Acquisition-Paket ab CHF 3'900 f&uuml;r eine nachhaltige Rekrutierungspipeline.&raquo;
+      </div>
+    </div>
+
+    <h3 style="font-family:var(--sd-font-display);font-size:20px;font-weight:700;margin:var(--sd-space-2xl) 0 var(--sd-space-lg);color:var(--sd-white)">Sprach-Regeln</h3>
+    <table class="spec-table" style="color:var(--sd-gray-300)">
+      <thead>
+        <tr><th style="color:var(--sd-gray-500);border-bottom-color:rgba(255,255,255,0.2)">Regel</th><th style="color:var(--sd-gray-500);border-bottom-color:rgba(255,255,255,0.2)">Beispiel</th></tr>
+      </thead>
+      <tbody>
+        <tr style="border-bottom-color:rgba(255,255,255,0.05)"><td>Immer &laquo;du&raquo; statt &laquo;Sie&raquo;</td><td>&laquo;Wir helfen <strong>dir</strong>&raquo; nicht &laquo;Wir helfen <strong>Ihnen</strong>&raquo;</td></tr>
+        <tr style="border-bottom-color:rgba(255,255,255,0.05)"><td>Kurze S&auml;tze, maximal 20 W&ouml;rter</td><td>Auf den Punkt. Nicht um den Brei herum.</td></tr>
+        <tr style="border-bottom-color:rgba(255,255,255,0.05)"><td>Schweizer Franken als &laquo;CHF&raquo; oder &laquo;Stutz&raquo;</td><td>&laquo;Ab CHF 130 pro Stunde&raquo; oder &laquo;130 Stutz die Stunde&raquo;</td></tr>
+        <tr style="border-bottom-color:rgba(255,255,255,0.05)"><td>Keine Anglizismen ohne Grund</td><td>&laquo;Kundengewinnung&raquo; statt &laquo;Lead Generation&raquo;</td></tr>
+        <tr style="border-bottom-color:rgba(255,255,255,0.05)"><td>Zahlen &gt; Adjektive</td><td>&laquo;12 Bewerbungen in 4 Wochen&raquo; statt &laquo;viele Bewerbungen schnell&raquo;</td></tr>
+        <tr><td>Regionaler Bezug wo passend</td><td>&laquo;Vom Simmental f&uuml;r das Berner Oberland&raquo;</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- DO'S AND DON'TS -->
+  <section class="brand-section" id="dos-donts">
+    <div class="section-overline">09 — Richtlinien</div>
+    <h2 class="section-title">Do's & Don'ts</h2>
+    <p class="section-subtitle">Klare Regeln f&uuml;r den konsistenten Umgang mit der Marke.</p>
+
+    <h3 style="font-family:var(--sd-font-display);font-size:20px;font-weight:700;margin-bottom:var(--sd-space-lg)">Logo</h3>
+    <div class="dos-donts">
+      <div class="dos-donts__col dos-donts__col--do">
+        <h4>&#10003; Richtig</h4>
+        <ul>
+          <li>Logo in Schwarz auf hellem Hintergrund</li>
+          <li>Logo in Weiss auf dunklem Hintergrund oder Gradient</li>
+          <li>Schutzzone einhalten (H&ouml;he &laquo;S&raquo;)</li>
+          <li>Mindestgr&ouml;sse: 120px digital, 30mm print</li>
+        </ul>
+      </div>
+      <div class="dos-donts__col dos-donts__col--dont">
+        <h4>&#10007; Falsch</h4>
+        <ul>
+          <li>Logo in Farbe (Orange, Rot, etc.)</li>
+          <li>Logo verzerren oder rotieren</li>
+          <li>Schatten oder Effekte auf das Logo</li>
+          <li>Logo auf unruhigen Hintergr&uuml;nden ohne Kontrast</li>
+          <li>Buchstaben des Logos einzeln verwenden</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="font-family:var(--sd-font-display);font-size:20px;font-weight:700;margin:var(--sd-space-2xl) 0 var(--sd-space-lg)">Farben</h3>
+    <div class="dos-donts">
+      <div class="dos-donts__col dos-donts__col--do">
+        <h4>&#10003; Richtig</h4>
+        <ul>
+          <li>Prim&auml;r-Gradient immer im 160&deg;-Winkel</li>
+          <li>Charcoal als Hauptfarbe f&uuml;r Text</li>
+          <li>Neutralt&ouml;ne f&uuml;r Fl&auml;chen, Orange/Rot f&uuml;r Akzente</li>
+          <li>Weiss oder Off-White als Haupthintergrund</li>
+        </ul>
+      </div>
+      <div class="dos-donts__col dos-donts__col--dont">
+        <h4>&#10007; Falsch</h4>
+        <ul>
+          <li>Gradient in anderen Winkeln verwenden</li>
+          <li>Orange/Rot als Fl&auml;chenfarbe f&uuml;r grosse Textbl&ouml;cke</li>
+          <li>Blaut&ouml;ne oder andere marken-fremde Farben mischen</li>
+          <li>Farben mit zu wenig Kontrast f&uuml;r Text (Accessibility!)</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="font-family:var(--sd-font-display);font-size:20px;font-weight:700;margin:var(--sd-space-2xl) 0 var(--sd-space-lg)">Typografie</h3>
+    <div class="dos-donts">
+      <div class="dos-donts__col dos-donts__col--do">
+        <h4>&#10003; Richtig</h4>
+        <ul>
+          <li>Montserrat f&uuml;r &Uuml;berschriften, Open Sans f&uuml;r Fliesstext</li>
+          <li>Gew&uuml;rztheit-Hierarchie einhalten (800 &rarr; 700 &rarr; 600 &rarr; 400)</li>
+          <li>Overlines immer uppercase mit Letter-spacing</li>
+          <li>Body-Text mindestens 16px, Zeilenabstand 1.7</li>
+        </ul>
+      </div>
+      <div class="dos-donts__col dos-donts__col--dont">
+        <h4>&#10007; Falsch</h4>
+        <ul>
+          <li>Andere Schriftarten verwenden</li>
+          <li>Montserrat f&uuml;r lange Fliesstexte</li>
+          <li>Body-Text unter 14px</li>
+          <li>Alles in Grossbuchstaben ausser Overlines und Buttons</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="font-family:var(--sd-font-display);font-size:20px;font-weight:700;margin:var(--sd-space-2xl) 0 var(--sd-space-lg)">Kommunikation</h3>
+    <div class="dos-donts">
+      <div class="dos-donts__col dos-donts__col--do">
+        <h4>&#10003; Richtig</h4>
+        <ul>
+          <li>Du-Ansprache, immer</li>
+          <li>Konkrete Zahlen und Ergebnisse nennen</li>
+          <li>Regionalen Bezug herstellen wo passend</li>
+          <li>Selbstbewusst und direkt formulieren</li>
+          <li>Humor und Lockerheit zulassen</li>
+        </ul>
+      </div>
+      <div class="dos-donts__col dos-donts__col--dont">
+        <h4>&#10007; Falsch</h4>
+        <ul>
+          <li>Siezen</li>
+          <li>Vage Versprechen (&laquo;optimale Ergebnisse&raquo;)</li>
+          <li>Corporate-Sprache und Buzzwords</li>
+          <li>Passive Formulierungen</li>
+          <li>&Uuml;bertriebene Fachbegriffe ohne Erkl&auml;rung</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CSS EXPORT -->
+  <section class="brand-section brand-section--alt" id="export">
+    <div class="section-overline">10 — F&uuml;r Entwickler</div>
+    <h2 class="section-title">CSS Export</h2>
+    <p class="section-subtitle">Kopiere diese CSS-Variablen direkt in dein Projekt, um die Markenfarben und Typo konsistent einzusetzen.</p>
+
+    <div class="code-block">
+      <button class="code-block__copy" onclick="copyCSS(this)">Kopieren</button>
+<span class="code-comment">/* simmental.digital Brand Tokens */</span>
+<span class="code-comment">/* Version 1.0 — M&auml;rz 2025 */</span>
+
+<span class="code-prop">:root</span> {
+  <span class="code-comment">/* Prim&auml;rfarben */</span>
+  <span class="code-prop">--sd-charcoal</span>: <span class="code-val">#4F565B</span>;
+  <span class="code-prop">--sd-orange</span>: <span class="code-val">#DB7100</span>;
+  <span class="code-prop">--sd-amber</span>: <span class="code-val">#E09900</span>;
+  <span class="code-prop">--sd-red-orange</span>: <span class="code-val">#E02B20</span>;
+
+  <span class="code-comment">/* Neutrale Farben */</span>
+  <span class="code-prop">--sd-black</span>: <span class="code-val">#1A1A1A</span>;
+  <span class="code-prop">--sd-dark</span>: <span class="code-val">#2D2D2D</span>;
+  <span class="code-prop">--sd-gray-700</span>: <span class="code-val">#4A4A4A</span>;
+  <span class="code-prop">--sd-gray-500</span>: <span class="code-val">#7A7A7A</span>;
+  <span class="code-prop">--sd-gray-300</span>: <span class="code-val">#B0B0B0</span>;
+  <span class="code-prop">--sd-gray-100</span>: <span class="code-val">#E8E8E8</span>;
+  <span class="code-prop">--sd-off-white</span>: <span class="code-val">#F5F5F3</span>;
+  <span class="code-prop">--sd-white</span>: <span class="code-val">#FFFFFF</span>;
+
+  <span class="code-comment">/* Gradienten */</span>
+  <span class="code-prop">--sd-gradient-primary</span>: <span class="code-str">linear-gradient(160deg, #E09900 0%, #E02B20 100%)</span>;
+  <span class="code-prop">--sd-gradient-charcoal</span>: <span class="code-str">linear-gradient(160deg, #4F565B 0%, #2D2D2D 100%)</span>;
+
+  <span class="code-comment">/* Typografie */</span>
+  <span class="code-prop">--sd-font-display</span>: <span class="code-str">'Montserrat', sans-serif</span>;
+  <span class="code-prop">--sd-font-body</span>: <span class="code-str">'Open Sans', sans-serif</span>;
+
+  <span class="code-comment">/* Spacing (8px Raster) */</span>
+  <span class="code-prop">--sd-space-xs</span>: <span class="code-val">4px</span>;
+  <span class="code-prop">--sd-space-sm</span>: <span class="code-val">8px</span>;
+  <span class="code-prop">--sd-space-md</span>: <span class="code-val">16px</span>;
+  <span class="code-prop">--sd-space-lg</span>: <span class="code-val">24px</span>;
+  <span class="code-prop">--sd-space-xl</span>: <span class="code-val">32px</span>;
+  <span class="code-prop">--sd-space-2xl</span>: <span class="code-val">48px</span>;
+  <span class="code-prop">--sd-space-3xl</span>: <span class="code-val">64px</span>;
+  <span class="code-prop">--sd-space-4xl</span>: <span class="code-val">96px</span>;
+
+  <span class="code-comment">/* Schatten */</span>
+  <span class="code-prop">--sd-shadow-card</span>: <span class="code-str">0 2px 12px rgba(0,0,0,0.08)</span>;
+  <span class="code-prop">--sd-shadow-elevated</span>: <span class="code-str">0 8px 30px rgba(0,0,0,0.12)</span>;
+
+  <span class="code-comment">/* Radii */</span>
+  <span class="code-prop">--sd-radius-sm</span>: <span class="code-val">3px</span>;
+  <span class="code-prop">--sd-radius-md</span>: <span class="code-val">5px</span>;
+  <span class="code-prop">--sd-radius-lg</span>: <span class="code-val">8px</span>;
+  <span class="code-prop">--sd-radius-xl</span>: <span class="code-val">12px</span>;
+}
+    </div>
+  </section>
+
+</main>
+
+<script>
+// Copy color hex on click
+function copyColor(el) {
+  const color = el.dataset.color || el.querySelector('.color-swatch__hex')?.textContent;
+  if (!color) return;
+  navigator.clipboard.writeText(color).then(() => {
+    el.classList.add('copied');
+    setTimeout(() => el.classList.remove('copied'), 1200);
+  });
+}
+
+// Copy CSS block
+function copyCSS(btn) {
+  const block = btn.parentElement;
+  const text = block.textContent.replace('Kopieren', '').trim();
+  navigator.clipboard.writeText(text).then(() => {
+    btn.textContent = 'Kopiert!';
+    setTimeout(() => btn.textContent = 'Kopieren', 2000);
+  });
+}
+
+// Navigation active state
+const sections = document.querySelectorAll('.brand-section[id]');
+const navLinks = document.querySelectorAll('.brand-nav a[href^="#"]');
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      navLinks.forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id);
+      });
+    }
+  });
+}, { rootMargin: '-20% 0px -80% 0px' });
+
+sections.forEach(section => observer.observe(section));
+
+// Mobile nav toggle
+const nav = document.getElementById('brandNav');
+nav.addEventListener('click', (e) => {
+  if (window.innerWidth <= 960 && e.target.tagName === 'A') {
+    nav.classList.remove('open');
+  }
+});
+
+if (window.innerWidth <= 960) {
+  const toggle = document.createElement('button');
+  toggle.textContent = '\u2630';
+  toggle.style.cssText = 'position:absolute;right:16px;top:14px;background:none;border:none;color:white;font-size:24px;cursor:pointer;z-index:101';
+  toggle.addEventListener('click', () => nav.classList.toggle('open'));
+  nav.prepend(toggle);
+}
+</script>
+
+</body>
+</html>
